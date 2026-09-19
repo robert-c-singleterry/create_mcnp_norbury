@@ -39,7 +39,7 @@ Contains
 !
      Call CD%Read_Meta ( PREFIX, METFILE )
 !
-     Open ( unit=CD%LUR, file=INFILE, status='old' )
+     Open ( newunit=CD%LUR, file=INFILE, status='old' )
 !
      Read ( unit=CD%LUR, fmt=* )
 !
